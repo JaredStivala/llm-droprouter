@@ -1,0 +1,34 @@
+[project]
+name = "llm-droprouter"
+version = "0.1.0"
+description = "LLM plugin for the models on DropRouter"
+readme = "README.md"
+authors = [{name = "DropRouter"}]
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = ["llm>=0.38"]
+
+[project.urls]
+Homepage = "https://github.com/JaredStivala/llm-droprouter"
+Issues = "https://github.com/JaredStivala/llm-droprouter/issues"
+DropRouter = "https://droprouter.com"
+
+[project.entry-points.llm]
+droprouter = "llm_droprouter"
+
+[dependency-groups]
+test = ["pytest"]
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["llm_droprouter"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint.isort]
+known-first-party = ["llm_droprouter"]
