@@ -6,7 +6,7 @@ readme = "README.md"
 authors = [{name = "DropRouter"}]
 license = "MIT"
 license-files = ["LICENSE"]
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 dependencies = ["llm>=0.38"]
 
 [project.urls]
